@@ -12,6 +12,23 @@ import Login from './components/Login';
 function App() { 
   return (
     <div className="App">
+      <h1
+  style={{
+    color: "green",
+    fontSize: "36px",
+    fontWeight: "bold",
+    textAlign: "center",
+    textShadow: "2px 2px 4px rgba(0, 0, 0, 0.2)",
+    fontFamily: "Arial, sans-serif",
+    marginTop: "30px",
+    letterSpacing: "2px",
+    background: "linear-gradient(to right, #e0ffe0, #ffffff)",
+    padding: "10px",
+    borderRadius: "8px"
+  }}
+>
+  Explore
+</h1>
 
       <BrowserRouter>
       <Header />
